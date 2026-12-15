@@ -1,0 +1,365 @@
+.resume-report {
+  width: 100%;
+  max-width: 1200px;
+  margin: 30px auto;
+  padding: 24px;
+  background: #f6f7fc;
+  color: #172033;
+  border-radius: 20px;
+  text-align: left;
+}
+
+.report-header {
+  display: flex;
+  align-items: center;
+  gap: 20px;
+  padding: 30px;
+  background: linear-gradient(
+    120deg, #102c58, #302060, #7545d9
+  );
+  color: white;
+  border-radius: 18px;
+  margin-bottom: 24px;
+}
+
+.report-header h1 {
+  font-size: clamp(24px, 3vw, 36px);
+  margin: 0;
+  color: white;
+}
+
+.report-header p {
+  margin: 8px 0 0;
+  color: #e5e7eb;
+}
+
+.report-date {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  margin-left: auto;
+  border: 1px solid #ffffff55;
+  padding: 10px 15px;
+  border-radius: 30px;
+  font-size: 13px;
+}
+
+.candidate-card {
+  display: flex;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 24px;
+  padding: 25px;
+  background: white;
+  border: 1px solid #e0e3ec;
+  border-radius: 18px;
+  margin-bottom: 22px;
+}
+
+.candidate-avatar {
+  width: 120px;
+  height: 120px;
+  flex-shrink: 0;
+  border: 3px solid #9271e7;
+  background: #ede9fe;
+  color: #6544ce;
+  border-radius: 50%;
+  display: grid;
+  place-items: center;
+}
+
+.candidate-details {
+  flex: 1;
+  min-width: 200px;
+  overflow-wrap: anywhere;
+}
+
+.candidate-details h3 {
+  color: #2563eb;
+  font-size: 18px;
+}
+
+.candidate-details h2 {
+  color: #111827;
+  margin: 12px 0;
+}
+
+.candidate-details p,
+.candidate-details h3 {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+
+.candidate-details p {
+  font-size: 14px;
+  margin: 10px 0;
+}
+
+.score-section {
+  display: flex;
+  justify-content: center;
+}
+
+.score-circle {
+  width: 150px;
+  height: 150px;
+  border-radius: 50%;
+  display: grid;
+  place-items: center;
+}
+
+.score-inner {
+  width: 125px;
+  height: 125px;
+  border-radius: 50%;
+  background: white;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+}
+
+.score-inner strong {
+  font-size: 38px;
+  color: #111827;
+}
+
+.score-inner span {
+  font-size: 12px;
+  color: #475569;
+}
+
+.resume-status {
+  background: #eaf7ef;
+  border: 1px solid #d1eadb;
+  padding: 20px;
+  border-radius: 14px;
+  text-align: center;
+  max-width: 190px;
+}
+
+.resume-status p {
+  font-size: 13px;
+  line-height: 1.6;
+}
+
+.report-grid {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 20px;
+}
+
+.report-card {
+  background: white;
+  border: 1px solid #e0e3ec;
+  border-radius: 16px;
+  overflow: hidden;
+}
+
+.report-card h3 {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  padding: 18px;
+  margin: 0;
+  font-size: 19px;
+}
+
+.skills-card h3,
+.experience-card h3 {
+  background: #edf2ff;
+  color: #173c88;
+}
+
+.strengths-card h3 {
+  background: #e7f7ed;
+  color: #15803d;
+}
+
+.improvements-card h3 {
+  background: #fff0e4;
+  color: #c2410c;
+}
+
+.skill-tags {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 10px;
+  padding: 20px;
+}
+
+.skill-tags span {
+  background: #e0ebfc;
+  color: #173c88;
+  padding: 9px 16px;
+  border-radius: 30px;
+  font-size: 14px;
+}
+
+.missing-tags span {
+  background: #fff0df;
+  color: #b45309;
+}
+
+.experience-content {
+  padding: 20px;
+}
+
+.experience-content h2 {
+  font-size: 28px;
+  margin: 0;
+  color: #172033;
+}
+
+.experience-content p {
+  margin: 8px 0;
+}
+
+.report-list {
+  padding: 20px;
+}
+
+.list-item {
+  display: flex;
+  align-items: flex-start;
+  gap: 12px;
+  margin-bottom: 14px;
+  font-size: 15px;
+  line-height: 1.6;
+}
+
+.list-item svg {
+  flex-shrink: 0;
+  margin-top: 3px;
+}
+
+.verdict-card {
+  display: flex;
+  align-items: center;
+  gap: 24px;
+  background: #ede8fc;
+  border: 1px solid #dcd2f7;
+  border-radius: 18px;
+  padding: 24px;
+  margin-top: 22px;
+}
+
+.verdict-content {
+  flex: 1;
+}
+
+.verdict-content h3 {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  color: #6544ce;
+}
+
+.verdict-content p {
+  line-height: 1.7;
+}
+
+.recommendation-box {
+  display: flex;
+  align-items: center;
+  gap: 15px;
+  padding: 20px;
+  max-width: 300px;
+  background: linear-gradient(
+    135deg, #8455e6, #4b259f
+  );
+  color: white;
+  border-radius: 15px;
+}
+
+.recommendation-box h3 {
+  margin: 6px 0 0;
+  color: white;
+}
+
+.score-disclaimer {
+  color: #64748b;
+  font-size: 12px;
+  text-align: center;
+  margin-top: 20px;
+}
+
+.download-report {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 10px;
+  margin: 20px auto;
+  background: #6544ce;
+  color: white;
+  padding: 14px 24px;
+  border: none;
+  border-radius: 10px;
+  cursor: pointer;
+}
+
+@media (max-width: 768px) {
+  .resume-report {
+    padding: 12px;
+  }
+
+  .report-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .report-header,
+  .candidate-card,
+  .verdict-card {
+    flex-direction: column;
+    align-items: stretch;
+  }
+
+  .report-date {
+    margin-left: 0;
+  }
+
+  .candidate-avatar {
+    margin: auto;
+  }
+
+  .resume-status,
+  .recommendation-box {
+    max-width: none;
+  }
+}
+
+@media print {
+  body * {
+    visibility: hidden;
+  }
+
+  .resume-report,
+  .resume-report * {
+    visibility: visible;
+  }
+
+  .resume-report {
+    position: absolute;
+    left: 0;
+    top: 0;
+    width: 100%;
+    margin: 0;
+    padding: 10px;
+  }
+
+  .download-report {
+    display: none !important;
+  }
+
+  .report-card,
+  .candidate-card,
+  .verdict-card {
+    break-inside: avoid;
+  }
+
+  * {
+    print-color-adjust: exact;
+    -webkit-print-color-adjust: exact;
+  }
+}

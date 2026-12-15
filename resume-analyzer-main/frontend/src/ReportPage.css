@@ -1,0 +1,100 @@
+.report-page {
+  min-height: 100vh;
+  background: #f4f3ff;
+}
+
+.report-navbar {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 15px;
+  padding: 20px 5%;
+  background: linear-gradient(
+    120deg, #17234f, #6544ce
+  );
+  color: white;
+  box-shadow: 0 4px 15px #00000015;
+}
+
+.report-brand {
+  font-size: 26px;
+  font-weight: 700;
+}
+
+.back-button {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 10px;
+  background: #ffffff20;
+  color: white;
+  border: 1px solid #ffffff50;
+  border-radius: 10px;
+  padding: 12px 20px;
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+.back-button:hover {
+  background: #ffffff40;
+}
+
+.report-page-content {
+  width: 100%;
+  max-width: 1400px;
+  margin: auto;
+  padding: 25px;
+  animation: reportFadeIn 0.5s ease;
+}
+
+.empty-report {
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  text-align: center;
+  padding: 25px;
+  color: #6544ce;
+}
+
+.empty-report button {
+  background: #6544ce;
+  color: white;
+  border: none;
+  padding: 14px 25px;
+  border-radius: 10px;
+  cursor: pointer;
+}
+
+@keyframes reportFadeIn {
+  from {
+    opacity: 0;
+    transform: translateY(15px);
+  }
+
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+@media (max-width: 600px) {
+  .report-navbar {
+    flex-wrap: wrap;
+  }
+
+  .report-brand {
+    font-size: 20px;
+  }
+
+  .report-page-content {
+    padding: 10px;
+  }
+}
+
+@media print {
+  .report-navbar {
+    display: none !important;
+  }
+}
